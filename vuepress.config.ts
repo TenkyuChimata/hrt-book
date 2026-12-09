@@ -53,6 +53,10 @@ export default defineUserConfig({
   title: 'Shizu\'s HRT Guide',
   description: 'Shizu\'s HRT Guide for transfemale',
   bundler: viteBundler(),
+  alias: app => ({
+    '@theme/resolvePrefix': app.dir.source('.vuepress/resolve-prefix.ts'),
+    '@theme/VPToggleSidebarButton.vue': app.dir.source('.vuepress/ToggleSidebarButton.vue'),
+  }),
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
     ['link', { rel: 'stylesheet', href: '/custom.css', type: 'text/css' }],

@@ -18,17 +18,17 @@
     "@peaceroad/markdown-it-multimd-table": "4.2.3-p7d.1",
     "@stylistic/eslint-plugin": "^6.1.0",
     "@vuepress/bundler-vite": "2.0.0-rc.33",
-    "@vuepress/plugin-markdown-image": "2.0.0-rc.144",
-    "@vuepress/theme-classic": "2.0.0-rc.144",
+    "@vuepress/plugin-markdown-image": "2.0.0-rc.143",
+    "@vuepress/theme-classic": "2.0.0-rc.142",
     "eslint": "^10.16.0",
     "markdown-it": "^15.0.3",
     "markdown-it-attrs": "^5.0.1",
     "markdown-it-bracketed-spans": "^1.0.3",
-    "sass": "^1.109.0",
+    "sass": "^1.108.2",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.75.0",
     "vue": "^3.5.47",
     "vuepress": "2.0.0-rc.33",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.171.1"
   }
 }
