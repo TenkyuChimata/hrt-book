@@ -88,7 +88,7 @@
 
 [DHT 的合成途径](../parts/Part5.md#dht-的合成途径)
 
-[DHT 异常: 例子](../parts/Part5.md#dht-异常-例子)
+[DHT 异常: 例子](../parts/Part5.md#dht-异常的例子)
 
 ## [Part 6 抗雄激素药物 (Antiandrogens) 篇](../parts/Part6.md)
 

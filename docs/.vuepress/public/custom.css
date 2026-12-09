@@ -2,7 +2,7 @@
   color: #ff56a2;
 }
 
-.dark .pink {
+[data-theme='dark'] .pink {
   color: #ffa6e8;
 }
 
@@ -10,7 +10,7 @@
   color: #0284c7;
 }
 
-.dark .blue {
+[data-theme='dark'] .blue {
   color: #7dc0ff;
 }
 
@@ -18,7 +18,7 @@
   color: #059669;
 }
 
-.dark .green {
+[data-theme='dark'] .green {
   color: #87cc55;
 }
 
@@ -26,7 +26,7 @@
   color: #eab308;
 }
 
-.dark .yellow {
+[data-theme='dark'] .yellow {
   color: #f9cb9c;
 }
 
@@ -34,7 +34,7 @@
   color: #dc2626;
 }
 
-.dark .red {
+[data-theme='dark'] .red {
   color: #ff5353;
 }
 
